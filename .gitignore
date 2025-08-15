@@ -1,0 +1,27 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Python caches
+__pycache__/
+*/__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/credentials.toml
+.streamlit/secrets.toml
+
+# Build / dist
+dist/
+build/
+
+# Project-specific
+seehow.md
+app/components/__pycache__/
+app/__pycache__/
+bb84/__pycache__/
+tests/__pycache__/
+
+
